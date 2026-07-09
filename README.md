@@ -5,7 +5,7 @@ A portfolio of industry-level cybersecurity projects completed as part of the Ka
 
 ---
 
-## Project 1 — Network Vulnerability Assessment & Penetration Testing
+## Project 1  Network Vulnerability Assessment & Penetration Testing
 
 **Objective:** Conduct a comprehensive security audit on an isolated lab environment to identify and exploit critical vulnerabilities in legacy network services.
 
@@ -26,11 +26,11 @@ A portfolio of industry-level cybersecurity projects completed as part of the Ka
 
 ---
 
-## Project 2 — Coming Soon
+## Project 2  Coming Soon
 
 ---
 
-## Project 3 — Coming Soon
+## Project 3  Coming Soon
 
 ---
 
