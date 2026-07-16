@@ -1,36 +1,67 @@
 # Karmix Tech Cybersecurity Internship
-### Amina Sheikh | 2026
 
-A portfolio of industry-level cybersecurity projects completed as part of the Karmix Tech Internship Program, focusing on vulnerability assessment, penetration testing, and threat analysis.
+**Intern:** Amina Sheikh  
+**Program:** Karmix Tech Cybersecurity Internship  
+**Duration:** 2026  
 
 ---
 
-## Project 1  Network Vulnerability Assessment & Penetration Testing
+## Project 1 — Network Vulnerability Assessment & Penetration Testing
 
-**Objective:** Conduct a comprehensive security audit on an isolated lab environment to identify and exploit critical vulnerabilities in legacy network services.
+📁 [Project1_NetworkVulnerabilityAssessment](./Project1_NetworkVulnerabilityAssessment/)
 
-**Target:** Metasploitable 2 | **Attacker:** Kali Linux 2026.1 | **Network:** Isolated VirtualBox Lab
+**Objective:** Comprehensive security audit on Metasploitable 2 to identify and exploit critical vulnerabilities in legacy network services.
 
-**Key Findings:**
+**Environment:**
+- Attacker: Kali Linux 2026.1 (192.168.56.102)
+- Target: Metasploitable 2 (192.168.56.101)
+- Network: Isolated VirtualBox Host-Only
+
+**Tools Used:** Nmap · Metasploit Framework · Wireshark · Kali Linux
+
+**Vulnerabilities Found:**
 
 | Vulnerability | CVE | CVSS | Severity |
 |---|---|---|---|
-| vsftpd 2.3.4 Backdoor — Root Shell Obtained | CVE-2011-2523 | 10.0 | 🔴 Critical |
-| Telnet Plaintext Credential Capture | — | 9.8 | 🔴 Critical |
-| NFS Root Filesystem Exported to All Hosts | — | 9.1 | 🔴 Critical |
-| FTP Anonymous Login Allowed | — | 7.5 | 🟠 High |
-
-**Tools:** Nmap · Metasploit Framework · Wireshark · Kali Linux
+| vsftpd 2.3.4 Backdoor — Root Shell | CVE-2011-2523 | 10.0 | 🔴 Critical |
+| Telnet Plaintext Credentials | — | 9.8 | 🔴 Critical |
+| NFS Root Export Wildcard | — | 9.1 | 🔴 Critical |
+| FTP Anonymous Login | — | 7.5 | 🟠 High |
 
 📄 [View Full VAPT Report](./Project1_NetworkVulnerabilityAssessment/VAPT_Report_Amina_Sheikh.pdf)
 
 ---
 
-## Project 2  Coming Soon
+## Project 3 — Vulnerability Assessment of Legacy Services
+
+📁 [Project3_LegacyServicesAssessment](./Project3_LegacyServicesAssessment/)
+
+**Objective:** Conduct a full vulnerability scan and assessment of legacy protocols — FTP, Telnet, and NFS — on Metasploitable 2.
+
+**Environment:**
+- Attacker: Kali Linux 2026.1 (192.168.56.102)
+- Target: Metasploitable 2 (192.168.56.101)
+- Network: Isolated VirtualBox Host-Only
+
+**Tools Used:** Nmap · FTP Client · Telnet Client · showmount
+
+**Vulnerabilities Found:**
+
+| Vulnerability | CVE | CVSS | Severity |
+|---|---|---|---|
+| Telnet Plaintext Credential Transmission | — | 9.8 | 🔴 Critical |
+| NFS Root Filesystem Exported to All Hosts | — | 9.1 | 🔴 Critical |
+| FTP Anonymous Login Allowed | — | 7.5 | 🟠 High |
+
+📄 [View Full Assessment Report](./Project3_LegacyServicesAssessment/Project3_LegacyServices_Report_Amina.pdf)
 
 ---
 
-## Project 3  Coming Soon
+## Tools & Technologies
+Kali Linux · Nmap · Metasploit · Wireshark · VirtualBox
+
+## Contact
+LinkedIn: [Amina Sheikh](#)
 
 ---
 
