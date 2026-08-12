@@ -31,6 +31,19 @@
 📄 [View Full VAPT Report](./Project1_NetworkVulnerabilityAssessment/VAPT_Report_Amina_Sheikh.pdf)
 
 ---
+## Project 2 — Malware Analysis & Sandbox Setup
+
+**Objective:** Build an isolated malware analysis sandbox and perform 
+static analysis on a test sample to identify file behavior and indicators.
+
+**Sample Analyzed:** eicar.com (EICAR Standard Antivirus Test File)
+
+**Tools:** file, strings, md5sum, sha256sum, VirusTotal
+
+**Key Result:** Confirmed via VirusTotal — 59/62 antivirus engines detected 
+the sample as the known EICAR test standard.
+
+📄 [View Full Report](./Project2_MalwareAnalysis/Malware_Analysis_Report_Amina.pdf)
 
 ## Project 3 — Vulnerability Assessment of Legacy Services
 
