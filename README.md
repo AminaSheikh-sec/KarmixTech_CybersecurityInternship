@@ -74,7 +74,7 @@ the sample as the known EICAR test standard.
 Kali Linux · Nmap · Metasploit · Wireshark · VirtualBox
 
 ## Contact
-LinkedIn: [Amina Sheikh](#)
+LinkedIn: [Amina Sheikh](https://www.linkedin.com/in/amina-sheikh-3ab0362b8/)
 
 ---
 
